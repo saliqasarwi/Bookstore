@@ -90,8 +90,7 @@ const BookCard: React.FC<BookCardProps> = ({ book, onAddToCart }) => {
           <div className="text-6xl text-gray-400">📚</div>
         </div>
       </Link>
-      
-      {/* Book Information */}
+        {/* Book Information */}
       <div className="p-4">
         <Link href={`/book/${book.id}`} className="block cursor-pointer">
           <h3 className="text-lg font-semibold text-gray-800 truncate hover:text-blue-600 transition-colors duration-200">{book.title}</h3>
@@ -139,7 +138,7 @@ const BookCard: React.FC<BookCardProps> = ({ book, onAddToCart }) => {
                 ? 'bg-green-600 text-white cursor-pointer'
                 : isAddingToCart
                 ? 'bg-blue-400 text-white cursor-wait'
-                : 'bg-blue-600 text-white hover:bg-blue-700 cursor-pointer'
+                : 'bg-blue-600 text-white hover:bg-purple-700 cursor-pointer'
             }`}
           >
             {showSuccess ? (

@@ -874,5 +874,25 @@ export const books: Book[] = [
     reviewCount: 16,
     inStock: true,
     featured: true,
+  },
+  {
+    id: '46',
+    title: 'Anne of Green Gables',
+    author: 'Lucy Maud Montgomery',
+    description: 'A timeless coming-of-age novel about Anne Shirley, an imaginative orphan who finds a home in Green Gables and changes the lives of those around her.',
+    price: 45.00,
+    image: '/images/book3.jpg',  
+    isbn: '978-0143135682',
+    genre: ['Literature', 'Classic', 'Fiction'],
+    tags: ['Classic', 'Orphan Story', 'Canadian Literature'],
+    datePublished: '1908-06-20',
+    pages: 320,
+    language: 'English',
+    publisher: 'Page Company',
+    rating: 4.9,
+    reviewCount: 120,
+    inStock: true,
+    featured: true,   
   }
+  
 ];
